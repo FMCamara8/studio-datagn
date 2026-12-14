@@ -1,0 +1,60 @@
+STUDIO DATA GN : L'APPLICATION À INSTALLER SUR TÉLÉPHONE
+Version 20261214-1846
+
+Ce dossier contient le Studio dans une version qu'on peut installer comme une application, sur Android, sur iPhone et même sur ordinateur. Une fois installé, il marche sans connexion.
+
+Il faut d'abord le mettre en ligne une fois, sur GitHub Pages (gratuit). Comptez un quart d'heure.
+
+
+1. METTRE LE STUDIO EN LIGNE
+
+a) Créez un compte sur https://github.com, ou utilisez celui de la communauté s'il existe. Le nom du compte apparaîtra dans l'adresse du Studio : https://NOM-DU-COMPTE.github.io/studio/
+
+b) En haut à droite, cliquez sur « + », puis « New repository ».
+   - Repository name : studio
+   - Cochez « Public ». Avec un compte gratuit, GitHub Pages ne marche qu'avec un dépôt public. Ce n'est pas un problème : le Studio ne contient que l'outil et les logos, aucune donnée de l'équipe.
+   - Cliquez sur « Create repository ».
+
+c) Sur la page du dépôt vide, cliquez sur le lien « uploading an existing file ».
+   Glissez dans la page le CONTENU du dossier Studio_DataGN_app, pas le dossier lui-même :
+   index.html, manifest.webmanifest, sw.js, LISEZMOI.txt et le dossier icons.
+   Attendez que tous les fichiers soient listés, puis cliquez sur « Commit changes ».
+   Vérifiez que le dossier icons apparaît bien dans le dépôt.
+
+d) Allez dans « Settings », puis « Pages » dans le menu de gauche.
+   - Source : « Deploy from a branch »
+   - Branch : « main », dossier « / (root) »
+   - Cliquez sur « Save ».
+
+e) Attendez une à trois minutes et rechargez la page. L'adresse s'affiche en haut : « Your site is live at… ». Ouvrez-la pour vérifier, puis envoyez-la à l'équipe.
+
+
+2. INSTALLER L'APPLICATION
+
+La première ouverture doit se faire avec une connexion. Ensuite, plus besoin.
+
+Android (Chrome) :
+   Ouvrez l'adresse. Sur l'accueil du Studio, touchez « Installer l'application ».
+   Si le bouton n'apparaît pas : menu ⋮ en haut à droite, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+
+iPhone (Safari) :
+   Ouvrez l'adresse dans Safari. Touchez le bouton Partager (le carré avec une flèche), puis « Sur l'écran d'accueil », puis « Ajouter ».
+
+Ordinateur (Chrome ou Edge) :
+   Ouvrez l'adresse, puis cliquez sur l'icône d'installation à droite de la barre d'adresse. Le fichier Studio_DataGN.html seul continue aussi de marcher.
+
+Pour vérifier le hors ligne : mettez le téléphone en mode avion et ouvrez l'application.
+
+
+3. PUBLIER UNE NOUVELLE VERSION
+
+Dans le dépôt, cliquez sur « Add file », puis « Upload files ». Glissez les nouveaux fichiers index.html et sw.js (et le dossier icons s'il a changé), puis « Commit changes ».
+Les applications déjà installées se mettent à jour à la prochaine ouverture avec une connexion. Parfois, il faut l'ouvrir deux fois.
+
+
+4. À SAVOIR
+
+- Les textes, modèles et images restent sur chaque appareil. Rien n'est partagé automatiquement entre les membres.
+- Pour avoir les mêmes programmes et partenaires partout, partagez le fichier de réglages (Réglages, « Exporter les réglages et les logos »).
+- Désinstaller l'application efface ses données. Faites des sauvegardes de temps en temps (Réglages, « Télécharger une sauvegarde »).
+- Le montage vidéo marche sur téléphone, mais il reste plus confortable sur ordinateur.
